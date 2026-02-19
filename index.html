@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Meme Battle Arena</title>
+	<link rel="stylesheet" href="css/meme-battle-arena-frontend.css">
+</head>
+<body>
+	<div class="mba-main">
+		<div class="mba-title">Meme Battle Arena</div>
+		<div class="mba-upload" style="text-align:center;">
+			<p>Welcome to Meme Battle Arena! Upload your meme, join a room, and battle for the funniest meme.<br><br>
+			<b>How to Play:</b><br>
+			1. Join or create a room.<br>
+			2. Upload your meme.<br>
+			3. Vote for the funniest meme.<br>
+			4. Climb the leaderboard!</p>
+			<a href="credits.html" class="play-btn" style="margin-bottom:1em;">Credits</a>
+		</div>
+		<div class="mba-vote">
+			<button id="join-room-btn">Join Room</button>
+			<button id="create-room-btn">Create Room</button>
+		</div>
+	</div>
+	<script>
+		document.getElementById('join-room-btn').onclick = function() {
+			window.location.href = 'meme-battle-arena-frontend.html?mode=join';
+		};
+		document.getElementById('create-room-btn').onclick = function() {
+			window.location.href = 'meme-battle-arena-frontend.html?mode=create';
+		};
+		// Optional: auto-redirect after 5s
+		// setTimeout(() => window.location.href = 'meme-battle-arena-frontend.html', 5000);
+	</script>
+</body>
+</html>

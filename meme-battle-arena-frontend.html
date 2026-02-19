@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Battle Arena</title>
+  <link rel="stylesheet" href="css/meme-battle-arena-frontend.css">
+</head>
+<body>
+  <div class="mba-main">
+    <div class="mba-title">Meme Battle Arena</div>
+    <form class="mba-upload" id="meme-upload-form">
+      <label for="meme_file">Upload Meme Image</label>
+      <input type="file" id="meme_file" name="meme_file" accept="image/*" required>
+      <label for="meme_text">Text Overlay (optional)</label>
+      <input type="text" id="meme_text" name="meme_text" maxlength="80" placeholder="Add a funny caption...">
+      <button type="submit">Upload Meme</button>
+    </form>
+    <div class="mba-battle">
+      <div class="mba-meme" id="battle-meme-left"></div>
+      <div class="mba-vs">VS</div>
+      <div class="mba-meme" id="battle-meme-right"></div>
+    </div>
+    <div class="mba-vote">
+      <button id="vote1">Vote Left</button>
+      <button id="vote2">Vote Right</button>
+    </div>
+    <div class="mba-leaderboard" id="leaderboard">
+      <!-- Leaderboard will be loaded here -->
+    </div>
+    <div class="mba-user-stats" id="user-stats">
+      <!-- User stats will be loaded here -->
+    </div>
+  </div>
+  <script src="js/meme-battle-arena-frontend.js"></script>
+</body>
+</html>

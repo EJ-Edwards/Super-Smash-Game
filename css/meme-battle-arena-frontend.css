@@ -1,0 +1,150 @@
+body {
+  background: #232526;
+  color: #fff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.mba-main {
+  max-width: 900px;
+  margin: 32px auto;
+  background: #333b;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #000a;
+  padding: 32px 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.mba-title {
+  font-size: 2.2rem;
+  margin-bottom: 0.5em;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #000a;
+}
+.mba-upload {
+  margin-bottom: 2em;
+  background: #222a;
+  border-radius: 12px;
+  padding: 18px 24px;
+  width: 100%;
+  max-width: 400px;
+}
+.mba-upload label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+.mba-upload input[type="file"] {
+  margin-bottom: 12px;
+}
+.mba-upload input[type="text"] {
+  width: 100%;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #888;
+  margin-bottom: 12px;
+}
+.mba-upload button {
+  background: linear-gradient(90deg, #00e6e6 0%, #3498db 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 32px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0004;
+  transition: background 0.2s, transform 0.2s;
+}
+.mba-upload button:hover {
+  background: linear-gradient(90deg, #3498db 0%, #00e6e6 100%);
+  transform: scale(1.05);
+}
+.mba-battle {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  margin: 32px 0 24px 0;
+  width: 100%;
+  max-width: 700px;
+}
+.mba-meme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #222a;
+  border-radius: 12px;
+  padding: 12px 12px 18px 12px;
+  min-width: 160px;
+  max-width: 240px;
+}
+.mba-meme img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 12px #0007;
+}
+.meme-text {
+  margin-top: 10px;
+  font-size: 1.1em;
+  color: #ffd700;
+  text-align: center;
+}
+.mba-vs {
+  font-size: 2.2em;
+  font-weight: bold;
+  color: #ffd700;
+  margin: 0 18px;
+}
+.mba-vote {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin: 18px 0 24px 0;
+}
+.mba-vote button {
+  background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0004;
+  transition: background 0.2s, transform 0.2s;
+}
+.mba-vote button:hover {
+  background: linear-gradient(90deg, #dd2476 0%, #ff512f 100%);
+  transform: scale(1.07);
+}
+.mba-leaderboard, .mba-user-stats {
+  background: #222a;
+  border-radius: 12px;
+  padding: 18px 24px;
+  margin: 18px 0;
+  width: 100%;
+  max-width: 400px;
+}
+.lb-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+@media (max-width: 900px) {
+  .mba-main {
+    padding: 12px 2vw 12px 2vw;
+  }
+  .mba-battle {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  .mba-meme img {
+    width: 120px;
+    height: 120px;
+  }
+}
